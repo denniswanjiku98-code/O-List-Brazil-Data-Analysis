@@ -1,15 +1,14 @@
 Project: Brazil-E-Commerce Data Analysis
 Microsoft Excel: Initial Data Inspection
-Excel was used at the beginning of the Olist Brazilian e-commerce project to become familiar with the structure of the customer dataset before more advanced analysis. The customer data were arranged as an Excel table, making it easier to inspect column headings, browse records and filter the data by geographical fields as shown in Figure 1 below
+Excel was used at the beginning of the Olist Brazilian e-commerce project to become familiar with the structure of the customer dataset before more advanced analysis. The customer data were arranged as an Excel table, making it easier to inspect column headings, browse records and filter the data by geographical fields as shown in Figure 1 as in the attached project.
  
-Figure 1: Customer dataset in Excel
 Understanding the data: The dataset contains five fields: customer_id, customer_unique_id, customer_zip_code_prefix, customer_city and customer_state. The customer_id identifies an individual customer record linked to an order, while customer_unique_id identifies the same customer across purchases. The ZIP code prefix, city and state support geographical analysis; ZIP code prefixes should remain text to preserve leading zeros.
 Initial data quality: The workbook contains 99,441 customer records, with no blank values in these five fields. The customer_id field has 99,441 distinct values, while customer_unique_id has 96,096 distinct values. This distinction is important for avoiding overcounting when measuring unique or repeat customers in later stages.
 
 Customer Geographical Analysis Using a PivotTable
 A PivotTable was created with customer_state in Rows and customer_id in Values, summarized by Count and sorted in descending order. This provided a simple comparison of the number of customer records across Brazil's 27 federal units.
  
-Figure 2. Customer records by state, summarized using an Excel PivotTable.
+
 Key findings: São Paulo (SP) recorded 41,746 customer records (41.98%), followed by Rio de Janeiro (RJ) with 12,852 (12.92%) and Minas Gerais (MG) with 11,635 (11.70%). Together, these three states accounted for 66.61% of all records. Roraima (RR) had the lowest count, with 46 records.
 Business significance: The results highlight a strong geographical concentration of customer activity. They provide a starting point for prioritizing markets and investigating regional sales, delivery costs and service performance. The PivotTable counts records, not distinct customers or merchandise sales.
 Transition to Python: Excel provided the initial data overview and geographical summary. Python was then used for broader data cleaning, transformation, dataset integration and preparation for SQL Server analysis and Power BI visualisation.
